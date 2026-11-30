@@ -1,0 +1,22 @@
+[project]
+name = "homework"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "dilawarzAlgorithm", email = "dilawarsingh2k5@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "numpy==2.3.3",
+    "pillow==11.3.0",
+    "torch==2.9.0",
+    "torchvision==0.24.0",
+]
+
+[project.scripts]
+homework = "homework:main"
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14.0"]
+build-backend = "uv_build"
