@@ -223,3 +223,4 @@ __marimo__/
 */data.csv
 */hw_data.csv
 */*.bin
+*.h5
