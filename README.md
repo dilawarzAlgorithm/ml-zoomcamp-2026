@@ -15,7 +15,7 @@ This repository contains my homework submissions, notes, and projects for the [M
 | **05** | Deploying Machine Learning Models       |  Completed  |                      [Module 5 HW folder](./05_deployment/homework)                       |
 | **06** | Decision Trees and Ensemble Learning    |  Completed  |                       [Module 6 Notebook](./06_tree/homework.ipynb)                       |
 | **07** | **Midterm Project**                     |  Completed  | [Midterm Project Repo](https://github.com/dilawarzAlgorithm/movie-blockbuster-prediction) |
-| **08** | Neural Networks and Deep Learning       | ⏳ Upcoming |                                             -                                             |
+| **08** | Neural Networks and Deep Learning       |  Completed  |                    [Module 7 HW folder](./07_deep_learning/homework/)                     |
 | **09** | Serverless Deep Learning                | ⏳ Upcoming |                                             -                                             |
 | **10** | Kubernetes                              | ⏳ Upcoming |                                             -                                             |
 | **11** | **Capstone Project 1**                  | ⏳ Upcoming |                                             -                                             |
