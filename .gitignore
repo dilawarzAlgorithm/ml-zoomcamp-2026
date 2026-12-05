@@ -224,3 +224,7 @@ __marimo__/
 */hw_data.csv
 */*.bin
 *.h5
+
+08_serverless/hair_classifier_v1.onnx.data
+08_serverless/hair_classifier_v1.onnx
+08_serverless/sample.jpeg
