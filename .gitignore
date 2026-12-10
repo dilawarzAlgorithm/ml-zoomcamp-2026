@@ -225,8 +225,8 @@ __marimo__/
 */*.bin
 *.h5
 *.pth
+*.onnx
+*onnx.data
 
 07_deep_learning/imagenet_classes.txt
-08_serverless/hair_classifier_v1.onnx.data
-08_serverless/hair_classifier_v1.onnx
-08_serverless/sample.jpeg
+08_serverless/homework/sample.jpeg
